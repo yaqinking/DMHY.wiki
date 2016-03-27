@@ -1,5 +1,43 @@
 ## DMHY 使用手册
 
+版本：1.5 beta
+
+主界面区域说明：
+
+- 左：搜索关键字存储区域
+    - 自动下载功能默认获取 3 天内和其它分类下的关键字   
+- 中上：主内容显示区域
+- 中下：自动下载种子信息存储区域
+    - 有需要可删除
+- 右：本地文件查看区域
+    - 双击打开文件
+    - 空格预览内容（使用 Preview.app 预览）
+    - 右击可选在 Finder 中查看文件
+
+主界面所有功能：
+
+![Imgur](http://i.imgur.com/bOg5w1t.png)
+
+打开默认显示：
+
+![Imgur](http://i.imgur.com/YxNY2ou.png)
+
+仅搜索时可选：
+
+![Imgur](http://i.imgur.com/8O0Y5aP.png)
+
+只观看本地 7 天内的文件时可选：
+
+![Imgur](http://i.imgur.com/zVslYdv.png)
+
+设置：
+
+![Imgur](http://i.imgur.com/Dw7idQY.png)
+
+![Imgur](http://i.imgur.com/6irF5IS.png)
+
+![Imgur](http://i.imgur.com/PnN9jh9.png)
+
 ### 理念及日常使用方法
 使用 `关键字` 过滤番组，然后 `每隔一定时间` 从网站获取  `当天订阅的番组` ，有 `新话数（ep.）` 程序自动下载，然后让 `uTorrent` 把获取到的种子（磁力链）添加到下载任务中，下载完成，开始食用。
 
