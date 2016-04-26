@@ -1,6 +1,6 @@
 ## DMHY 使用手册
 
-版本：1.5 beta
+版本：1.5.2
 
 主界面区域说明：
 
@@ -32,11 +32,9 @@
 
 设置：
 
-![Imgur](http://i.imgur.com/Dw7idQY.png)
+![Imgur](http://i.imgur.com/x1ofBnX.jpg)
 
-![Imgur](http://i.imgur.com/6irF5IS.png)
-
-![Imgur](http://i.imgur.com/PnN9jh9.png)
+![Imgur](http://i.imgur.com/NyqV81y.jpg)
 
 ### 理念及日常使用方法
 使用 `关键字` 过滤番组，然后 `每隔一定时间` 从网站获取  `当天订阅的番组` ，有 `新话数（ep.）` 程序自动下载，然后让 `uTorrent` 把获取到的种子（磁力链）添加到下载任务中，下载完成，开始食用。
@@ -46,11 +44,14 @@
 日常使用的话在右侧搜索。
 
 ### 自动下载的详细设置
+
+提示：下面出现的 uTorrent 可替换为其它同类客户端，如：Transmission，qBittorrent 等，对应设置理念基本一样的 poi。
+
 1. 从 [release](https://github.com/yaqinking/DMHY/releases) 里下载最新版解压到 Applications 文件夹里。
 2. 在设置里调整自己的偏好
     -  是下载种子还是使用 uTorrent 打开磁力链。
-    -  下载种子的存储路径。
-    -  自动检查是否有当天订阅的新番的新种子间隔时间。<br/> ![Imgur](http://i.imgur.com/hscauiQ.png) <br/> ~~目前多站点支持还在开发中~~
+    -  下载种子的存储路径。（默认存储到当前用户下载文件夹里。）
+    -  自动检查是否有最近 3 天订阅的新番的新种子间隔时间。<br/> ![Imgur](http://i.imgur.com/x1ofBnX.jpg) <br/> ~~目前多站点支持还在开发中~~
 3. 添加订阅，等番组更新
     1. 在左侧 `添加` `关键字` 到 `已订阅的关键字里`
         1. 关键字设定以 `番组搜索关键字` + `字幕组` + `字幕类型` 为好。如：`传颂 幻樱 BIG5`（中间有空格）
